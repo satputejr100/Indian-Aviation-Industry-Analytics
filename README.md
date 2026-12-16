@@ -7,6 +7,7 @@ An Excel-based competitive intelligence dashboard analysing passenger traffic, a
 
 ## Business Objectives:
 -Compare passenger traffic across selected airlines.
+
 -Analyse passenger load factors and airline performance.
 -Examine annual market-share trends.
 -Identify monthly passenger demand patterns.
