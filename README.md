@@ -83,7 +83,5 @@ Fare Data:
 ## Data Sources:
 
 -Passenger traffic and load-factor data: Directorate General of Civil Aviation (DGCA), India.
--Historical airfare dataset: [Flight Fare Analysis – GitHub.](https://github.com/Avij112/flight-fare-analysis)
-Fare comparisons are based on the available historical dataset and may have differences in route coverage.
 
-Historical fare averages should not be interpreted as current ticket prices.
+-Historical airfare dataset: [Flight Fare Analysis – GitHub.](https://github.com/Avij112/flight-fare-analysis)
